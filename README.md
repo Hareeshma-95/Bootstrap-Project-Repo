@@ -43,4 +43,4 @@ Bootstrap Icons
 
 View Live Website
 
-[![Live Portfolio](https://img.shields.io/badge/LIVE-PORTFOLIO-0088CC?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://tourmaline-cassata-9e0e90.netlify.app/)
+[![Live Bootstrap Project](https://img.shields.io/badge/LIVE-PROJECT0088CC?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://tourmaline-cassata-9e0e90.netlify.app/)
